@@ -8,13 +8,13 @@ This project demonstrates smooth scroll-based motion, performance-optimized anim
 
 ## 🔗 Live Demo
 
-👉 [Live Website Link Here]
+👉 [https://shagunkimothi.github.io/itzfizz-scroll/]
 
 ---
 
 ## 📂 GitHub Repository
 
-👉 [GitHub Repo Link Here]
+👉 [https://github.com/shagunkimothi/itzfizz-scroll]
 
 ---
 
